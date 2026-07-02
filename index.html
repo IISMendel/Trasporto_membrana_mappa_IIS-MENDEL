@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Il Trasporto Trans Membrana - Mappa Lineare</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c5234;
+            text-align: center;
+            border-bottom: 3px solid #4a7c59;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        .sezione {
+            margin: 25px 0;
+            padding: 20px;
+            border-left: 5px solid #4a7c59;
+            background-color: #f8f9fa;
+            border-radius: 5px;
+        }
+        .sezione h2 {
+            color: #2c5234;
+            margin-top: 0;
+            font-size: 1.5em;
+        }
+        .trasporto-passivo {
+            background-color: #e3f2fd;
+            border-left-color: #2196f3;
+        }
+        .trasporto-attivo {
+            background-color: #fff3e0;
+            border-left-color: #ff9800;
+        }
+        .endocitosi-esocitosi {
+            background-color: #f3e5f5;
+            border-left-color: #9c27b0;
+        }
+        .caratteristiche {
+            background-color: #e8f5e8;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border-left: 3px solid #4a7c59;
+        }
+        .tipo-trasporto {
+            background-color: #fff3cd;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border-left: 4px solid #ffc107;
+        }
+        .esempi {
+            background-color: #d1ecf1;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border-left: 3px solid #17a2b8;
+        }
+        .parola-chiave {
+            background-color: #fff;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-weight: bold;
+            color: #2c5234;
+            border: 1px solid #4a7c59;
+        }
+        .freccia {
+            text-align: center;
+            font-size: 2em;
+            color: #4a7c59;
+        }
+        .confronto {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+            gap: 15px;
+        }
+        .confronto-box {
+            flex: 1;
+            padding: 15px;
+            border-radius: 8px;
+            border: 2px solid;
+            text-align: center;
+        }
+        .passivo {
+            background-color: #e3f2fd;
+            border-color: #2196f3;
+        }
+        .attivo {
+            background-color: #fff3e0;
+            border-color: #ff9800;
+        }
+        .numero-sezione {
+            background-color: #4a7c59;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 50%;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .intro-box {
+            background-color: #e6f3ff;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid #0066cc;
+            margin: 20px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚪 IL TRASPORTO TRANS MEMBRANA 🚪</h1>
+        
+        <div class="intro-box">
+            <h2 style="color: #0066cc; margin-top: 0;">🎯 CONCETTO BASE</h2>
+            <div style="font-size: 1.2em;">
+                La membrana cellulare è <span class="parola-chiave">SEMIPERMEABILE</span><br>
+                Controlla il passaggio di sostanze dentro/fuori la cellula
+            </div>
+            <div style="margin-top: 15px; font-size: 1.1em;">
+                <strong>3 TIPI PRINCIPALI:</strong><br>
+                🔵 Trasporto Passivo → 🟠 Trasporto Attivo → 🟣 Endocitosi/Esocitosi
+            </div>
+        </div>
+
+        <div class="confronto">
+            <div class="confronto-box passivo">
+                <h3>🔵 PASSIVO</h3>
+                <strong>SENZA ENERGIA</strong><br>
+                Segue il gradiente<br>
+                (da tanto a poco)
+            </div>
+            <div class="confronto-box attivo">
+                <h3>🟠 ATTIVO</h3>
+                <strong>CON ENERGIA (ATP)</strong><br>
+                Contro il gradiente<br>
+                (da poco a tanto)
+            </div>
+            <div class="confronto-box" style="background-color: #f3e5f5; border-color: #9c27b0;">
+                <h3>🟣 VESCICOLARE</h3>
+                <strong>CON ENERGIA</strong><br>
+                Grosse molecole<br>
+                o tante insieme
+            </div>
+        </div>
+
+        <div class="freccia">⬇️</div>
+
+        <div class="sezione trasporto-passivo">
+            <h2><span class="numero-sezione">1</span>TRASPORTO PASSIVO 🔵</h2>
+            <div class="caratteristiche">
+                <strong>🔍 CARATTERISTICHE GENERALI:</strong><br>
+                • <span class="parola-chiave">SENZA ENERGIA</span> (no ATP)<br>
+                • Segue il <span class="parola-chiave">GRADIENTE DI CONCENTRAZIONE</span><br>
+                • Da concentrazione alta → concentrazione bassa<br>
+                • Spontaneo ed automatico
+            </div>
+
+            <div class="tipo-trasporto">
+                <h3>🌊 DIFFUSIONE SEMPLICE</h3>
+                <div class="caratteristiche">
+                    <strong>Come funziona:</strong> Sostanze passano <span class="parola-chiave">DIRETTAMENTE</span> attraverso la membrana
+                </div>
+                <div class="esempi">
+                    <strong>📝 ESEMPI:</strong><br>
+                    • <span class="parola-chiave">Ossigeno (O₂)</span> - entra nella cellula<br>
+                    • <span class="parola-chiave">Anidride carbonica (CO₂)</span> - esce dalla cellula<br>
+                    • <span class="parola-chiave">Acqua</span> - attraversa la membrana<br>
+                    • Molecole piccole e liposolubili
+                </div>
+            </div>
+
+            <div class="tipo-trasporto">
+                <h3>🚇 DIFFUSIONE FACILITATA</h3>
+                <div class="caratteristiche">
+                    <strong>Come funziona:</strong> Sostanze passano attraverso <span class="parola-chiave">PROTEINE TRASPORTATRICI</span>
+                </div>
+                <div class="esempi">
+                    <strong>📝 ESEMPI:</strong><br>
+                    • <span class="parola-chiave">Glucosio</span> - attraverso trasportatori specifici<br>
+                    • <span class="parola-chiave">Ioni</span> - attraverso canali ionici<br>
+                    • Molecole polari e grandi<br>
+                    • Amminoacidi
+                </div>
+            </div>
+
+            <div class="tipo-trasporto">
+                <h3>💧 OSMOSI</h3>
+                <div class="caratteristiche">
+                    <strong>Come funziona:</strong> Passaggio di <span class="parola-chiave">ACQUA</span> attraverso membrana semipermeabile
+                </div>
+                <div class="esempi">
+                    <strong>📝 DIREZIONE:</strong><br>
+                    • Da soluzione <span class="parola-chiave">IPOTONICA</span> (meno concentrata)<br>
+                    • A soluzione <span class="parola-chiave">IPERTONICA</span> (più concentrata)<br>
+                    • Equilibrio = soluzione <span class="parola-chiave">ISOTONICA</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="freccia">⬇️</div>
+
+        <div class="sezione trasporto-attivo">
+            <h2><span class="numero-sezione">2</span>TRASPORTO ATTIVO 🟠</h2>
+            <div class="caratteristiche">
+                <strong>🔍 CARATTERISTICHE GENERALI:</strong><br>
+                • <span class="parola-chiave">RICHIEDE ENERGIA</span> (ATP)<br>
+                • <span class="parola-chiave">CONTRO</span> il gradiente di concentrazione<br>
+                • Da concentrazione bassa → concentrazione alta<br>
+                • Usa proteine trasportatrici specifiche
+            </div>
+
+            <div class="tipo-trasporto">
+                <h3>🔋 TRASPORTO ATTIVO PRIMARIO</h3>
+                <div class="caratteristiche">
+                    <strong>Come funziona:</strong> Usa <span class="parola-chiave">DIRETTAMENTE ATP</span>
+                </div>
+                <div class="esempi">
+                    <strong>📝 ESEMPIO PRINCIPALE:</strong><br>
+                    • <span class="parola-chiave">POMPA SODIO-POTASSIO</span><br>
+                    • Butta fuori 3 Na⁺ (sodio)<br>
+                    • Fa entrare 2 K⁺ (potassio)<br>
+                    • Mantiene il potenziale di membrana
+                </div>
+            </div>
+
+            <div class="tipo-trasporto">
+                <h3>🔄 TRASPORTO ATTIVO SECONDARIO</h3>
+                <div class="caratteristiche">
+                    <strong>Come funziona:</strong> Usa <span class="parola-chiave">INDIRETTAMENTE</span> l'energia di altri gradienti
+                </div>
+                <div class="esempi">
+                    <strong>📝 ESEMPI:</strong><br>
+                    • <span class="parola-chiave">Cotrasporto</span> (simporto)<br>
+                    • <span class="parola-chiave">Controtrasporto</span> (antiporto)<br>
+                    • Sfrutta il gradiente del sodio<br>
+                    • Trasporto glucosio nell'intestino
+                </div>
+            </div>
+        </div>
+
+        <div class="freccia">⬇️</div>
+
+        <div class="sezione endocitosi-esocitosi">
+            <h2><span class="numero-sezione">3</span>ENDOCITOSI ed ESOCITOSI 🟣</h2>
+            <div class="caratteristiche">
+                <strong>🔍 CARATTERISTICHE GENERALI:</strong><br>
+                • <span class="parola-chiave">RICHIEDE ENERGIA</span> (ATP)<br>
+                • Per <span class="parola-chiave">MOLECOLE GRANDI</span> o grosse quantità<br>
+                • Usa <span class="parola-chiave">VESCICOLE</span><br>
+                • Coinvolge deformazione della membrana
+            </div>
+
+            <div class="tipo-trasporto">
+                <h3>📥 ENDOCITOSI</h3>
+                <div class="caratteristiche">
+                    <strong>Definizione:</strong> La cellula <span class="parola-chiave">INGLOBA</span> sostanze dall'esterno
+                </div>
+                <div class="esempi">
+                    <strong>📝 TIPI:</strong><br>
+                    • <span class="parola-chiave">FAGOCITOSI</span> - "mangia" particelle solide<br>
+                    • <span class="parola-chiave">PINOCITOSI</span> - "beve" liquidi<br>
+                    • <span class="parola-chiave">ENDOCITOSI MEDIATA</span> - recettori specifici<br>
+                    • Esempio: globuli bianchi che mangiano batteri
+                </div>
+            </div>
+
+            <div class="tipo-trasporto">
+                <h3>📤 ESOCITOSI</h3>
+                <div class="caratteristiche">
+                    <strong>Definizione:</strong> La cellula <span class="parola-chiave">ESPELLE</span> sostanze verso l'esterno
+                </div>
+                <div class="esempi">
+                    <strong>📝 ESEMPI:</strong><br>
+                    • <span class="parola-chiave">Secrezione ormoni</span><br>
+                    • <span class="parola-chiave">Rilascio neurotrasmettitori</span><br>
+                    • <span class="parola-chiave">Eliminazione prodotti di scarto</span><br>
+                    • Secrezione digestiva (enzimi)
+                </div>
+            </div>
+        </div>
+
+        <div style="background-color: #d4edda; padding: 20px; border-radius: 10px; margin-top: 30px; border: 2px solid #155724;">
+            <h3 style="color: #155724; text-align: center;">📋 SCHEMA RIASSUNTIVO</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 20px;">
+                <div style="background: #e3f2fd; padding: 15px; border-radius: 8px; border: 2px solid #2196f3; text-align: center;">
+                    <strong>🔵 DIFFUSIONE SEMPLICE</strong><br>
+                    Senza energia<br>
+                    O₂, CO₂, H₂O
+                </div>
+                <div style="background: #e3f2fd; padding: 15px; border-radius: 8px; border: 2px solid #2196f3; text-align: center;">
+                    <strong>🔵 DIFFUSIONE FACILITATA</strong><br>
+                    Senza energia<br>
+                    Glucosio, ioni
+                </div>
+                <div style="background: #e3f2fd; padding: 15px; border-radius: 8px; border: 2px solid #2196f3; text-align: center;">
+                    <strong>🔵 OSMOSI</strong><br>
+                    Senza energia<br>
+                    Solo acqua
+                </div>
+                <div style="background: #fff3e0; padding: 15px; border-radius: 8px; border: 2px solid #ff9800; text-align: center;">
+                    <strong>🟠 TRASPORTO ATTIVO</strong><br>
+                    Con energia (ATP)<br>
+                    Pompa Na⁺/K⁺
+                </div>
+                <div style="background: #f3e5f5; padding: 15px; border-radius: 8px; border: 2px solid #9c27b0; text-align: center;">
+                    <strong>🟣 ENDOCITOSI</strong><br>
+                    Con energia (ATP)<br>
+                    Fagocitosi, pinocitosi
+                </div>
+                <div style="background: #f3e5f5; padding: 15px; border-radius: 8px; border: 2px solid #9c27b0; text-align: center;">
+                    <strong>🟣 ESOCITOSI</strong><br>
+                    Con energia (ATP)<br>
+                    Secrezione sostanze
+                </div>
+            </div>
+        </div>
+
+        <div style="background-color: #fff3cd; padding: 20px; border-radius: 10px; margin-top: 20px; border: 2px solid #ffc107;">
+            <h3 style="color: #856404; text-align: center;">🎯 REGOLE IMPORTANTI PER IL TEST</h3>
+            <div style="font-size: 1.1em; line-height: 1.8;">
+                <strong>✅ RICORDA:</strong><br>
+                • <span class="parola-chiave">Passivo</span> = NO energia, segue gradiente<br>
+                • <span class="parola-chiave">Attivo</span> = SÌ energia, contro gradiente<br>
+                • <span class="parola-chiave">Osmosi</span> = solo movimento dell'acqua<br>
+                • <span class="parola-chiave">Fagocitosi</span> = mangia solidi<br>
+                • <span class="parola-chiave">Pinocitosi</span> = beve liquidi<br>
+                • <span class="parola-chiave">ATP</span> = energia per trasporto attivo
+            </div>
+        </div>
+    </div>
+</body>
+</html>
